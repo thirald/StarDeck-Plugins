@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 2,
+  "version_catalogue": 3,
   "modules": [
     {
       "id": "philips-hue",
@@ -121,6 +121,25 @@
       "fichier": "utilitaires/pack-utilitaire/pack-utilitaire-1.0.0.zip",
       "taille_octets": 391808,
       "empreinte_sha256": "c36c7e397bd5727167c194f2b3afe91cff17ffea56fde46e36962234a722a0ec"
+    },
+    {
+      "id": "medal",
+      "nom": "Medal",
+      "api": 1,
+      "categorie": "utilitaires",
+      "resume": "Clip, capture et long enregistrement Medal, clip confirmé sur la touche.",
+      "description": "Envoie les raccourcis réglés dans Medal (lus sur ce PC) : clip, capture d'écran, long enregistrement. La touche affiche ✓ CLIP quand Medal a enregistré le clip et FERMÉ quand Medal ne tourne pas. Ouvre aussi Medal et le dossier des clips.",
+      "tags": [
+        "clip",
+        "capture",
+        "vidéo"
+      ],
+      "logo": "utilitaires/medal/logo.png",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.21.0",
+      "fichier": "utilitaires/medal/medal-1.0.0.zip",
+      "taille_octets": 19210,
+      "empreinte_sha256": "5d9ff46ebf50dc40afff65acdf69ec7b60f90e55e1aa16e6bbb875627b51d104"
     }
   ]
 }
