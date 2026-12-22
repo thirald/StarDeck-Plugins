@@ -1,0 +1,17 @@
+{
+  "id": "goxlr",
+  "nom": "GoXLR",
+  "categorie": "audio",
+  "description": "Routages et profils audio de la GoXLR, états réels affichés.",
+  "version": "1.0.0",
+  "stardeck_minimum": "1.20.0",
+  "auteur": "ThiRalD",
+  "actions": [
+    "Routage",
+    "Profil"
+  ],
+  "fichiers": [
+    "goxlr_ws.py",
+    "goxlr.zip"
+  ]
+}
