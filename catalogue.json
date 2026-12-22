@@ -17,11 +17,11 @@
       "nom": "Lecteur multimédia",
       "categorie": "audio",
       "description": "Lecture, pause, titres et pochette depuis Windows, sans compte.",
-      "version": "1.0.0",
-      "stardeck_minimum": "1.20.0",
-      "fichier": "audio/lecteur-multimedia/lecteur-multimedia-1.0.0.zip",
-      "taille_octets": 79539,
-      "empreinte_sha256": "47d2afc29b5f174249e1c6aa20a521b1050faf6346bd2bc269345e9d520e889e"
+      "version": "1.0.1",
+      "stardeck_minimum": "1.20.1",
+      "fichier": "audio/lecteur-multimedia/lecteur-multimedia-1.0.1.zip",
+      "taille_octets": 97503,
+      "empreinte_sha256": "b8cc6870760b13a8b51b8df551df22ec1212f67b7bfe3edd712c92e67acc3803"
     },
     {
       "id": "goxlr",
