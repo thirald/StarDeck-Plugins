@@ -1,0 +1,15 @@
+{
+  "id": "pack-utilitaire",
+  "nom": "Pack Utilitaire",
+  "categorie": "utilitaires",
+  "description": "Icônes originales : émojis, audio, multimédia, travail, productivité, flèches.",
+  "version": "1.0.0",
+  "stardeck_minimum": "1.20.0",
+  "auteur": "ThiRalD",
+  "actions": [
+    "Icônes utilitaires"
+  ],
+  "fichiers": [
+    "utilitaire.zip"
+  ]
+}
