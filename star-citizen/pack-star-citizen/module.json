@@ -1,0 +1,15 @@
+{
+  "id": "pack-sc",
+  "nom": "Pack Star Citizen",
+  "categorie": "star-citizen",
+  "description": "Icônes Star Citizen en 7 couleurs pour les menus de création de boutons.",
+  "version": "1.0.0",
+  "stardeck_minimum": "1.20.0",
+  "auteur": "ThiRalD",
+  "actions": [
+    "Icônes Star Citizen"
+  ],
+  "fichiers": [
+    "packsc.zip"
+  ]
+}
