@@ -11,6 +11,116 @@
       "fichier": "maison/philips-hue/philips-hue-1.0.0.zip",
       "taille_octets": 143517,
       "empreinte_sha256": "fb5e8355014276beffd049cbd4e43d52a2de582644a2db62d0c8474deab78b31"
+    },
+    {
+      "id": "spotify",
+      "nom": "Lecteur multimédia",
+      "categorie": "audio",
+      "description": "Lecture, pause, titres et pochette depuis Windows, sans compte.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "audio/lecteur-multimedia/lecteur-multimedia-1.0.0.zip",
+      "taille_octets": 79539,
+      "empreinte_sha256": "47d2afc29b5f174249e1c6aa20a521b1050faf6346bd2bc269345e9d520e889e"
+    },
+    {
+      "id": "goxlr",
+      "nom": "GoXLR",
+      "categorie": "audio",
+      "description": "Routages et profils audio de la GoXLR, états réels affichés.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "audio/goxlr/goxlr-1.0.0.zip",
+      "taille_octets": 75041,
+      "empreinte_sha256": "5cd40bdc73e8a41845d03c438b582c2f4c2b8e10ded204a422b189fac6285545"
+    },
+    {
+      "id": "volume",
+      "nom": "Volume Controller",
+      "categorie": "audio",
+      "description": "Volume par application détectée, avec le vrai logo, la barre et le pourcentage.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "audio/volume-controller/volume-controller-1.0.0.zip",
+      "taille_octets": 15788,
+      "empreinte_sha256": "f8d33514c91d7b6bffb827d97ba448936ee674325907a26c9bc359d64803c239"
+    },
+    {
+      "id": "icue",
+      "nom": "iCUE",
+      "categorie": "materiel",
+      "description": "Batterie adaptative et microphone du matériel Corsair détecté par iCUE.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "materiel/icue/icue-1.0.0.zip",
+      "taille_octets": 24055,
+      "empreinte_sha256": "ba581fb7d6693c083772b09ed0cef4c28bed8adbf0c9da124807843d2963491d"
+    },
+    {
+      "id": "claude",
+      "nom": "Claude",
+      "categorie": "utilitaires",
+      "description": "Écran Usage de Claude : limites, modèle, contexte et jetons, lu sur ce PC sans compte.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "utilitaires/claude/claude-1.0.0.zip",
+      "taille_octets": 5262,
+      "empreinte_sha256": "64c3b1b67b06ab469e483d607b5960ea00fd41d1e784f36c09a3e297c6c146e8"
+    },
+    {
+      "id": "vscode",
+      "nom": "Visual Studio Code",
+      "categorie": "utilitaires",
+      "description": "Ouvrir Claude Code dans Visual Studio Code, préremplir une demande, ouvrir un dossier.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "utilitaires/visual-studio-code/visual-studio-code-1.0.0.zip",
+      "taille_octets": 5262,
+      "empreinte_sha256": "3dd31d0d04fc170eb252af58e8b151682a25f2866567997ee65a9f8542446943"
+    },
+    {
+      "id": "sctel",
+      "nom": "Star Citizen Telemetry",
+      "categorie": "star-citizen",
+      "description": "Télémétrie officielle du jeu en local : valeurs en direct et actions du jeu.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "star-citizen/telemetrie/telemetrie-1.0.0.zip",
+      "taille_octets": 7437729,
+      "empreinte_sha256": "6abea771cfedb87a70786d5c2dc63602645fc652e4fa480173f061eff568bfce"
+    },
+    {
+      "id": "pack-sc",
+      "nom": "Pack Star Citizen",
+      "categorie": "star-citizen",
+      "description": "Icônes Star Citizen en 7 couleurs pour les menus de création de boutons.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "star-citizen/pack-star-citizen/pack-star-citizen-1.0.0.zip",
+      "taille_octets": 11771166,
+      "empreinte_sha256": "8a10bced88fbec88675497c81a22efad189d4647c491ebc4f4e57f3450415090"
+    },
+    {
+      "id": "pack-discord",
+      "nom": "Pack Icône Discord",
+      "categorie": "utilitaires",
+      "description": "Logos Discord pour les menus de création de boutons.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "utilitaires/pack-icone-discord/pack-icone-discord-1.0.0.zip",
+      "taille_octets": 619234,
+      "empreinte_sha256": "f1a6be6630bb51772f923f9e36b2a147947e907ad23613d28885af81ae3d74aa"
+    },
+    {
+      "id": "pack-utilitaire",
+      "nom": "Pack Utilitaire",
+      "categorie": "utilitaires",
+      "description": "Icônes originales : émojis, audio, multimédia, travail, productivité, flèches.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "utilitaires/pack-utilitaire/pack-utilitaire-1.0.0.zip",
+      "taille_octets": 391808,
+      "empreinte_sha256": "c36c7e397bd5727167c194f2b3afe91cff17ffea56fde46e36962234a722a0ec"
     }
   ]
 }
