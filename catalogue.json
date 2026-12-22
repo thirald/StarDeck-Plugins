@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 3,
+  "version_catalogue": 4,
   "modules": [
     {
       "id": "philips-hue",
@@ -135,11 +135,11 @@
         "vidéo"
       ],
       "logo": "utilitaires/medal/logo.png",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "stardeck_minimum": "1.21.0",
-      "fichier": "utilitaires/medal/medal-1.0.0.zip",
-      "taille_octets": 19210,
-      "empreinte_sha256": "5d9ff46ebf50dc40afff65acdf69ec7b60f90e55e1aa16e6bbb875627b51d104"
+      "fichier": "utilitaires/medal/medal-1.0.1.zip",
+      "taille_octets": 15898,
+      "empreinte_sha256": "82909b91b62f33f4d0a8bba0cdd4f59808c3618ca633f24221c4b52e0f5ea7c8"
     }
   ]
 }
