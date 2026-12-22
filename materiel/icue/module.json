@@ -1,0 +1,20 @@
+{
+  "id": "icue",
+  "nom": "iCUE",
+  "categorie": "materiel",
+  "description": "Batterie adaptative et microphone du matériel Corsair détecté par iCUE.",
+  "version": "1.0.0",
+  "stardeck_minimum": "1.20.0",
+  "auteur": "ThiRalD",
+  "actions": [
+    "État de la batterie",
+    "Microphone"
+  ],
+  "fichiers": [
+    "volume_icue.py",
+    "icue_sdk.py",
+    "sonde_icue.py",
+    "Sonde-iCUE.bat",
+    "ICUE-SDK-NOTICE.txt"
+  ]
+}
