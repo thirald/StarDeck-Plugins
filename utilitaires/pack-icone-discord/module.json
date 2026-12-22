@@ -1,0 +1,15 @@
+{
+  "id": "pack-discord",
+  "nom": "Pack Icône Discord",
+  "categorie": "utilitaires",
+  "description": "Logos Discord pour les menus de création de boutons.",
+  "version": "1.0.0",
+  "stardeck_minimum": "1.20.0",
+  "auteur": "ThiRalD",
+  "actions": [
+    "Icônes Discord"
+  ],
+  "fichiers": [
+    "application.zip"
+  ]
+}
