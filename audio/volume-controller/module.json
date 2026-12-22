@@ -1,0 +1,15 @@
+{
+  "id": "volume",
+  "nom": "Volume Controller",
+  "categorie": "audio",
+  "description": "Volume par application détectée, avec le vrai logo, la barre et le pourcentage.",
+  "version": "1.0.0",
+  "stardeck_minimum": "1.20.0",
+  "auteur": "ThiRalD",
+  "actions": [
+    "Volume par application"
+  ],
+  "fichiers": [
+    "volume_icue.py"
+  ]
+}
