@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 1,
+  "version_catalogue": 2,
   "modules": [
     {
       "id": "philips-hue",
