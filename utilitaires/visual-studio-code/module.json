@@ -1,0 +1,16 @@
+{
+  "id": "vscode",
+  "nom": "Visual Studio Code",
+  "categorie": "utilitaires",
+  "description": "Ouvrir Claude Code dans Visual Studio Code, préremplir une demande, ouvrir un dossier.",
+  "version": "1.0.0",
+  "stardeck_minimum": "1.20.0",
+  "auteur": "ThiRalD",
+  "actions": [
+    "Ouvrir Claude Code",
+    "Ouvrir un dossier"
+  ],
+  "fichiers": [
+    "claude_usage.py"
+  ]
+}
