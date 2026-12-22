@@ -1,0 +1,19 @@
+{
+  "id": "sctel",
+  "nom": "Star Citizen Telemetry",
+  "categorie": "star-citizen",
+  "description": "Télémétrie officielle du jeu en local : valeurs en direct et actions du jeu.",
+  "version": "1.0.0",
+  "stardeck_minimum": "1.20.0",
+  "auteur": "ThiRalD",
+  "actions": [
+    "Valeur en direct",
+    "Action du jeu"
+  ],
+  "fichiers": [
+    "sc_telemetry.py",
+    "sc_telemetry_catalog.py",
+    "sc_telemetry_tables.py",
+    "sctelemetry.zip"
+  ]
+}
