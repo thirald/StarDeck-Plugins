@@ -3,8 +3,8 @@
   "nom": "Lecteur multimédia",
   "categorie": "audio",
   "description": "Lecture, pause, titres et pochette depuis Windows, sans compte.",
-  "version": "1.0.0",
-  "stardeck_minimum": "1.20.0",
+  "version": "1.0.1",
+  "stardeck_minimum": "1.20.1",
   "auteur": "ThiRalD",
   "actions": [
     "Lecture / Pause",
