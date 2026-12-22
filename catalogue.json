@@ -1,0 +1,16 @@
+{
+  "version_catalogue": 1,
+  "modules": [
+    {
+      "id": "philips-hue",
+      "nom": "Philips Hue",
+      "categorie": "maison",
+      "description": "Lumières et ambiance selon le jeu.",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.20.0",
+      "fichier": "maison/philips-hue/philips-hue-1.0.0.zip",
+      "taille_octets": 143517,
+      "empreinte_sha256": "fb5e8355014276beffd049cbd4e43d52a2de582644a2db62d0c8474deab78b31"
+    }
+  ]
+}
