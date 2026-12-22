@@ -1,0 +1,15 @@
+{
+  "id": "claude",
+  "nom": "Claude",
+  "categorie": "utilitaires",
+  "description": "Écran Usage de Claude : limites, modèle, contexte et jetons, lu sur ce PC sans compte.",
+  "version": "1.0.0",
+  "stardeck_minimum": "1.20.0",
+  "auteur": "ThiRalD",
+  "actions": [
+    "Écran Usage"
+  ],
+  "fichiers": [
+    "claude_usage.py"
+  ]
+}
