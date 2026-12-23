@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 4,
+  "version_catalogue": 5,
   "modules": [
     {
       "id": "philips-hue",
@@ -140,6 +140,25 @@
       "fichier": "utilitaires/medal/medal-1.0.1.zip",
       "taille_octets": 15898,
       "empreinte_sha256": "82909b91b62f33f4d0a8bba0cdd4f59808c3618ca633f24221c4b52e0f5ea7c8"
+    },
+    {
+      "id": "boutons-processus",
+      "nom": "Boutons processus",
+      "api": 1,
+      "categorie": "star-citizen",
+      "resume": "Boutons à étapes réalistes, désactivés par défaut, choix par bouton.",
+      "description": "Train, VTOL, portes, verrous, Power, moteurs, Weapons, Shields, Windcomp, ATC, ATC Cargo, ATC Docking Port et WIPE casque en boutons processus. Choix par bouton : icône par défaut ou processus. Icônes standard incluses. Limite API 1 : ne remplace pas automatiquement les boutons existants.",
+      "tags": [
+        "processus",
+        "télémétrie",
+        "icônes"
+      ],
+      "logo": "star-citizen/boutons-processus/logo.png",
+      "version": "1.0.0",
+      "stardeck_minimum": "1.21.0",
+      "fichier": "star-citizen/boutons-processus/boutons-processus-1.0.0.zip",
+      "taille_octets": 1447779,
+      "empreinte_sha256": "ac8c8d0c56a09ac4e1becfbf042f3a575032aab8c7670b3b21a94b42e9dbb660"
     }
   ]
 }
