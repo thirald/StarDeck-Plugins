@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 8,
+  "version_catalogue": 9,
   "modules": [
     {
       "id": "philips-hue",
@@ -38,12 +38,12 @@
       "id": "volume",
       "nom": "Volume Controller",
       "categorie": "audio",
-      "description": "Volume par application détectée, avec le vrai logo, le curseur, le pourcentage et couper.",
-      "version": "1.1.0",
-      "stardeck_minimum": "1.20.0",
-      "fichier": "audio/volume-controller/volume-controller-1.1.0.zip",
-      "taille_octets": 16268,
-      "empreinte_sha256": "54672d4d5376a610dbd633ff8aae32ab6f13a1a4d76959c37007dabd59926751"
+      "description": "Volume par application, vrai logo, couper au logo, sorties choisies et renommées, casque, enceintes, GoXLR.",
+      "version": "1.2.0",
+      "stardeck_minimum": "1.21.3",
+      "fichier": "audio/volume-controller/volume-controller-1.2.0.zip",
+      "taille_octets": 17721,
+      "empreinte_sha256": "14d5629d20862fba7bc8bd48c9266a37b026bd2d6a799a9b55aba2383fbafcd6"
     },
     {
       "id": "icue",
