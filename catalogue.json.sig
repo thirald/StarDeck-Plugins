@@ -2,7 +2,7 @@
   "signatures": [
     {
       "cle": "cedric",
-      "signature": "o9t4Z5yESXao0XOD4lPs3diCQlG9dAqqvHzA80X1AEA11vtkTDfJBIMPDJzbEHku/8ve16uplRdPx1EsGwpFCA=="
+      "signature": "WkA7EDW40JIAEmyqVTa6Vz7tKO5b+An5bwBDrQFtOt6W+vPLZO0rm6HI83Xw2xFctYObyvNJJDAZypxzk472DA=="
     }
   ]
 }

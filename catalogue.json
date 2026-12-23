@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 6,
+  "version_catalogue": 7,
   "modules": [
     {
       "id": "philips-hue",
@@ -38,12 +38,12 @@
       "id": "volume",
       "nom": "Volume Controller",
       "categorie": "audio",
-      "description": "Volume par application détectée, avec le vrai logo, la barre et le pourcentage.",
-      "version": "1.0.0",
+      "description": "Volume par application détectée, avec le vrai logo, le curseur, le pourcentage et couper.",
+      "version": "1.1.0",
       "stardeck_minimum": "1.20.0",
-      "fichier": "audio/volume-controller/volume-controller-1.0.0.zip",
-      "taille_octets": 15788,
-      "empreinte_sha256": "f8d33514c91d7b6bffb827d97ba448936ee674325907a26c9bc359d64803c239"
+      "fichier": "audio/volume-controller/volume-controller-1.1.0.zip",
+      "taille_octets": 16268,
+      "empreinte_sha256": "54672d4d5376a610dbd633ff8aae32ab6f13a1a4d76959c37007dabd59926751"
     },
     {
       "id": "icue",
