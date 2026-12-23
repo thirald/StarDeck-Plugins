@@ -1,8 +1,8 @@
 {
   "signatures": [
     {
-      "cle": "rius",
-      "signature": "/K3dGXFS0qw2MFhmiYhSgOGznCcGPyZu+P68fRlBkPY4mJ4c5g32bv1o+aZgmWgRr02TU59TKRyoTGPydNADCg=="
+      "cle": "cedric",
+      "signature": "o8UUpsyFJD2ZeEphajpXlMFWZlDhuHfltKHieiA1/uQyXYXswstsxPWZqCwLppTDrVhp8BvCL0oSHXfZ7BlvCA=="
     }
   ]
 }
