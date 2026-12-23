@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 7,
+  "version_catalogue": 8,
   "modules": [
     {
       "id": "philips-hue",
@@ -82,12 +82,12 @@
       "id": "sctel",
       "nom": "Star Citizen Telemetry",
       "categorie": "star-citizen",
-      "description": "Télémétrie officielle du jeu en local : valeurs en direct et actions du jeu.",
-      "version": "1.0.0",
-      "stardeck_minimum": "1.20.0",
-      "fichier": "star-citizen/telemetrie/telemetrie-1.0.0.zip",
-      "taille_octets": 7437729,
-      "empreinte_sha256": "6abea771cfedb87a70786d5c2dc63602645fc652e4fa480173f061eff568bfce"
+      "description": "Télémétrie officielle du jeu en local : valeurs en direct et actions du jeu. Icônes néon et style jeu : allumées, éteintes ou grisées, et logo selon l’état (porte ouverte ou fermée) dans la couleur de ton choix.",
+      "version": "1.1.0",
+      "stardeck_minimum": "1.22.0",
+      "fichier": "star-citizen/telemetrie/telemetrie-1.1.0.zip",
+      "taille_octets": 19461192,
+      "empreinte_sha256": "a6672d04429c7db19d65585088d926196ada2ae82cee5a963a66f996a49de551"
     },
     {
       "id": "pack-sc",
