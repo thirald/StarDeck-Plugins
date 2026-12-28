@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 9,
+  "version_catalogue": 10,
   "modules": [
     {
       "id": "philips-hue",
@@ -13,6 +13,30 @@
       "empreinte_sha256": "fb5e8355014276beffd049cbd4e43d52a2de582644a2db62d0c8474deab78b31"
     },
     {
+      "id": "hue-lumieres",
+      "nom": "Philips Hue (plugin)",
+      "api": 2,
+      "categorie": "maison",
+      "resume": "Lumières Philips Hue : allumer, scènes, couleurs, luminosité, ambiance du jeu.",
+      "description": "Version plugin de Philips Hue : allumer et éteindre, scènes, couleur, luminosité, température du blanc, cycle de couleurs, dossier des lumières de la maison et ambiance selon le jeu. Le pont s'appaire depuis la page de réglages du plugin.",
+      "tags": [
+        "maison",
+        "lumières",
+        "hue",
+        "ambiance"
+      ],
+      "logo": "maison/hue-lumieres/logo.png",
+      "version": "2.0.0",
+      "stardeck_minimum": "1.22.5",
+      "permissions": [
+        "reseau_local",
+        "jeu"
+      ],
+      "fichier": "maison/hue-lumieres/hue-lumieres-2.0.0.zip",
+      "taille_octets": 151480,
+      "empreinte_sha256": "f4426bc40bd5da989adcd9915df1f9a38fd3760e579ed09fe879aa6c56c39553"
+    },
+    {
       "id": "spotify",
       "nom": "Lecteur multimédia",
       "categorie": "audio",
@@ -22,6 +46,27 @@
       "fichier": "audio/lecteur-multimedia/lecteur-multimedia-1.0.1.zip",
       "taille_octets": 97503,
       "empreinte_sha256": "b8cc6870760b13a8b51b8df551df22ec1212f67b7bfe3edd712c92e67acc3803"
+    },
+    {
+      "id": "spotify-controle",
+      "nom": "Spotify (plugin)",
+      "api": 2,
+      "categorie": "audio",
+      "resume": "Lecture, titres, aléatoire et répétition, avec la pochette du titre en cours.",
+      "description": "Version plugin du Lecteur multimédia : lecture et pause, titre suivant et précédent, aléatoire, répétition et titre en cours avec sa pochette. Lu depuis Windows, sans compte. S'installe à côté de l'ancien module, qui reste en place.",
+      "tags": [
+        "audio",
+        "musique",
+        "spotify",
+        "lecteur"
+      ],
+      "logo": "audio/spotify-controle/logo.png",
+      "version": "2.0.0",
+      "stardeck_minimum": "1.22.5",
+      "permissions": [],
+      "fichier": "audio/spotify-controle/spotify-controle-2.0.0.zip",
+      "taille_octets": 121523,
+      "empreinte_sha256": "1ece2474e2dbd23546b56ad87dc8b8997da4d2f8b64af7cb92742b8e8be672c2"
     },
     {
       "id": "goxlr",
@@ -35,15 +80,50 @@
       "empreinte_sha256": "5cd40bdc73e8a41845d03c438b582c2f4c2b8e10ded204a422b189fac6285545"
     },
     {
+      "id": "goxlr-controle",
+      "nom": "GoXLR (plugin)",
+      "api": 2,
+      "categorie": "audio",
+      "resume": "Routages et profils de la GoXLR, avec leur état réel.",
+      "description": "Version plugin du module GoXLR : routages des voies et changement de profil, avec l'état réel affiché. Passe par l'appli GoXLR de ce PC (réseau local). Un seul des deux parle à la GoXLR : si l'ancien module GoXLR est actif, c'est lui qui la garde.",
+      "tags": [
+        "audio",
+        "goxlr",
+        "routage",
+        "profil"
+      ],
+      "logo": "audio/goxlr-controle/logo.png",
+      "version": "2.0.0",
+      "stardeck_minimum": "1.22.5",
+      "permissions": [
+        "reseau_local"
+      ],
+      "fichier": "audio/goxlr-controle/goxlr-controle-2.0.0.zip",
+      "taille_octets": 91511,
+      "empreinte_sha256": "5d112a06fcb58fe97069061395c2b3b017b0a1483f474697bb81a185719d0923"
+    },
+    {
       "id": "volume",
       "nom": "Volume Controller",
+      "api": 2,
       "categorie": "audio",
-      "description": "Volume par application, vrai logo, couper au logo, sorties choisies et renommées, casque, enceintes, GoXLR.",
-      "version": "1.2.0",
-      "stardeck_minimum": "1.21.3",
-      "fichier": "audio/volume-controller/volume-controller-1.2.0.zip",
-      "taille_octets": 17721,
-      "empreinte_sha256": "14d5629d20862fba7bc8bd48c9266a37b026bd2d6a799a9b55aba2383fbafcd6"
+      "resume": "Volume par application avec vrai logo et curseur, couper au logo, sorties audio.",
+      "description": "Mixeur par application : vrai logo, pourcentage et curseur sur la page, jauge avec + et − sur les boîtiers, toucher le logo coupe ou remet le son. Boutons Monter, Baisser, Couper et Mettre à un niveau pour une application ou le volume général, et boutons Sortie (casque, enceintes, sortie de l'application en focus, micro suivant). Les sorties souhaitées se règlent dans Paramètres → Sorties audio. Reprend tout seul les boutons Volume Controller déjà posés.",
+      "tags": [
+        "audio",
+        "volume",
+        "mixeur",
+        "sortie"
+      ],
+      "logo": "audio/volume-controller/logo.png",
+      "version": "2.0.0",
+      "permissions": [
+        "audio"
+      ],
+      "fichier": "audio/volume-controller/volume-controller-2.0.0.zip",
+      "taille_octets": 12436,
+      "empreinte_sha256": "ec4cff78c6e5bf4ccc070f108923d33712f5bded7ae85f043bfd4e140b1eea84",
+      "stardeck_minimum": "1.22.5"
     },
     {
       "id": "icue",
@@ -57,6 +137,27 @@
       "empreinte_sha256": "ba581fb7d6693c083772b09ed0cef4c28bed8adbf0c9da124807843d2963491d"
     },
     {
+      "id": "icue-materiel",
+      "nom": "iCUE (plugin)",
+      "api": 2,
+      "categorie": "materiel",
+      "resume": "Batterie et micro du casque du matériel Corsair détecté par iCUE.",
+      "description": "Version plugin d'iCUE : niveau de batterie des appareils sans fil et état du micro du casque, lus par iCUE sur ce PC.",
+      "tags": [
+        "matériel",
+        "corsair",
+        "batterie",
+        "micro"
+      ],
+      "logo": "materiel/icue-materiel/logo.png",
+      "version": "2.0.0",
+      "stardeck_minimum": "1.22.5",
+      "permissions": [],
+      "fichier": "materiel/icue-materiel/icue-materiel-2.0.0.zip",
+      "taille_octets": 32471,
+      "empreinte_sha256": "14df0674735107e4038ca7eef0d69efddbe502acc2999983f5fa74c3a038c06e"
+    },
+    {
       "id": "claude",
       "nom": "Claude",
       "categorie": "utilitaires",
@@ -68,15 +169,54 @@
       "empreinte_sha256": "64c3b1b67b06ab469e483d607b5960ea00fd41d1e784f36c09a3e297c6c146e8"
     },
     {
+      "id": "claude-code",
+      "nom": "Claude Code (plugin)",
+      "api": 2,
+      "categorie": "utilitaires",
+      "resume": "État et usage de Claude Code, lus sur ce PC sans compte.",
+      "description": "Version plugin du module Claude : état de Claude Code et écran Usage (limites, modèle, contexte et jetons), lus dans les fichiers de Claude Code sur ce PC, sans compte.",
+      "tags": [
+        "claude",
+        "code",
+        "usage",
+        "ia"
+      ],
+      "logo": "utilitaires/claude-code/logo.png",
+      "version": "2.0.0",
+      "stardeck_minimum": "1.22.5",
+      "permissions": [
+        "fichiers:claude code"
+      ],
+      "fichier": "utilitaires/claude-code/claude-code-2.0.0.zip",
+      "taille_octets": 27598,
+      "empreinte_sha256": "65e39dc34b88b8c78daaccce9b77b09d887ec92e3c540d025c9a15cfc3a2727f"
+    },
+    {
       "id": "vscode",
       "nom": "Visual Studio Code",
+      "api": 2,
       "categorie": "utilitaires",
-      "description": "Ouvrir Claude Code dans Visual Studio Code, préremplir une demande, ouvrir un dossier.",
-      "version": "1.0.0",
-      "stardeck_minimum": "1.20.0",
-      "fichier": "utilitaires/visual-studio-code/visual-studio-code-1.0.0.zip",
-      "taille_octets": 5262,
-      "empreinte_sha256": "3dd31d0d04fc170eb252af58e8b151682a25f2866567997ee65a9f8542446943"
+      "resume": "Claude Code, prompts collés dans l'onglet en cours, dossiers et raccourcis de VS Code.",
+      "description": "Ouvre Claude Code dans Visual Studio Code, colle un prompt dans l'onglet Claude Code en cours (Entrée en option), ouvre un dossier et envoie les raccourcis de VS Code. Rien n'est tapé si VS Code n'est pas au premier plan. Reprend tout seul les boutons VS Code déjà posés.",
+      "tags": [
+        "claude",
+        "code",
+        "prompt",
+        "développement"
+      ],
+      "logo": "utilitaires/visual-studio-code/logo.png",
+      "version": "2.0.0",
+      "permissions": [
+        "liens:vscode",
+        "presse_papiers",
+        "fenetres",
+        "touches",
+        "fichiers:vs code"
+      ],
+      "fichier": "utilitaires/visual-studio-code/visual-studio-code-2.0.0.zip",
+      "taille_octets": 13515,
+      "empreinte_sha256": "c245ae9ebc411e5e683c3cb4de919b83fdca19a3dce8cbf1e469e5945cac050f",
+      "stardeck_minimum": "1.22.5"
     },
     {
       "id": "sctel",
@@ -88,6 +228,30 @@
       "fichier": "star-citizen/telemetrie/telemetrie-1.1.0.zip",
       "taille_octets": 19461192,
       "empreinte_sha256": "a6672d04429c7db19d65585088d926196ada2ae82cee5a963a66f996a49de551"
+    },
+    {
+      "id": "sc-telemetrie",
+      "nom": "Télémétrie Star Citizen",
+      "api": 2,
+      "categorie": "star-citizen",
+      "resume": "Valeurs du jeu en direct, boutons d'état et actions du jeu sur appui, en local.",
+      "description": "Télémétrie officielle du jeu, en local seulement (127.0.0.1) : valeurs en direct, boutons d'état colorés, actions du jeu sur appui. Projet indépendant, ni approuvé ni soutenu par RSI ou Cloud Imperium Games.",
+      "tags": [
+        "star citizen",
+        "télémétrie",
+        "jeu",
+        "vaisseau"
+      ],
+      "logo": "star-citizen/sc-telemetrie/logo.png",
+      "version": "2.0.0",
+      "stardeck_minimum": "1.22.5",
+      "permissions": [
+        "jeu",
+        "touches"
+      ],
+      "fichier": "star-citizen/sc-telemetrie/sc-telemetrie-2.0.0.zip",
+      "taille_octets": 36225,
+      "empreinte_sha256": "f4958b8fa80b9195da78fb6a5df10fa7c3d2b4e516ac573c12c2763116c66982"
     },
     {
       "id": "pack-sc",
