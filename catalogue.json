@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 11,
+  "version_catalogue": 12,
   "modules": [
     {
       "id": "philips-hue",
@@ -304,6 +304,29 @@
       "fichier": "utilitaires/medal/medal-1.0.1.zip",
       "taille_octets": 15898,
       "empreinte_sha256": "82909b91b62f33f4d0a8bba0cdd4f59808c3618ca633f24221c4b52e0f5ea7c8"
+    },
+    {
+      "id": "space-engineers-2",
+      "nom": "SE2 Télémétrie StarDeck",
+      "api": 2,
+      "categorie": "space-engineers-2",
+      "resume": "Énergie, hydrogène, cargo, minage et écrans modulables Space Engineers 2.",
+      "description": "Télémétrie Space Engineers 2 dans StarDeck. Active le plugin dans le Catalogue : le profil Space Engineers 2 apparaît après Bureau, le plugin jeu normal s'installe silencieusement si absent, puis le grand bouton LANCER SPACE ENGINEERS 2 lance le jeu avec la télémétrie. Aucun fichier .bat sur le bureau.",
+      "tags": [
+        "space engineers 2",
+        "télémétrie",
+        "écrans"
+      ],
+      "logo": "space-engineers-2/se2-telemetrie/logo.png",
+      "version": "1.1.0",
+      "stardeck_minimum": "1.23.2",
+      "permissions": [
+        "commandes_jeu",
+        "jeu"
+      ],
+      "fichier": "space-engineers-2/se2-telemetrie/se2-telemetrie-stardeck-1.1.0.zip",
+      "taille_octets": 30285,
+      "empreinte_sha256": "eeb807048e545a3ef8bd94cd14361f2059e4ad2383a24d55d863493632f37f26"
     }
   ]
 }
