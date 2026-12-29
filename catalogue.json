@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 10,
+  "version_catalogue": 11,
   "modules": [
     {
       "id": "philips-hue",
@@ -93,14 +93,14 @@
         "profil"
       ],
       "logo": "audio/goxlr-controle/logo.png",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "stardeck_minimum": "1.22.5",
       "permissions": [
         "reseau_local"
       ],
-      "fichier": "audio/goxlr-controle/goxlr-controle-2.0.0.zip",
-      "taille_octets": 91511,
-      "empreinte_sha256": "5d112a06fcb58fe97069061395c2b3b017b0a1483f474697bb81a185719d0923"
+      "fichier": "audio/goxlr-controle/goxlr-controle-2.0.1.zip",
+      "taille_octets": 91542,
+      "empreinte_sha256": "8781720c9110c9200c99307c14e0da7e084c1d9edaf7e69f0dd5d78a58631443"
     },
     {
       "id": "volume",
@@ -235,7 +235,7 @@
       "api": 2,
       "categorie": "star-citizen",
       "resume": "Valeurs du jeu en direct, boutons d'état et actions du jeu sur appui, en local.",
-      "description": "Télémétrie officielle du jeu, en local seulement (127.0.0.1) : valeurs en direct, boutons d'état colorés, actions du jeu sur appui. Projet indépendant, ni approuvé ni soutenu par RSI ou Cloud Imperium Games.",
+      "description": "Télémétrie officielle du jeu, en local seulement (127.0.0.1) : valeurs en direct, boutons d'état colorés avec leurs icônes, actions du jeu sur appui. Projet indépendant, ni approuvé ni soutenu par RSI ou Cloud Imperium Games.",
       "tags": [
         "star citizen",
         "télémétrie",
@@ -243,15 +243,15 @@
         "vaisseau"
       ],
       "logo": "star-citizen/sc-telemetrie/logo.png",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "stardeck_minimum": "1.22.5",
       "permissions": [
         "jeu",
         "touches"
       ],
-      "fichier": "star-citizen/sc-telemetrie/sc-telemetrie-2.0.0.zip",
-      "taille_octets": 36225,
-      "empreinte_sha256": "f4958b8fa80b9195da78fb6a5df10fa7c3d2b4e516ac573c12c2763116c66982"
+      "fichier": "star-citizen/sc-telemetrie/sc-telemetrie-2.0.1.zip",
+      "taille_octets": 7219452,
+      "empreinte_sha256": "cee0e218d3433c980cc31f59874deb07060922f7e646c579563a145a1c00fa96"
     },
     {
       "id": "pack-sc",
