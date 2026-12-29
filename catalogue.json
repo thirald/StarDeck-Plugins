@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 12,
+  "version_catalogue": 13,
   "modules": [
     {
       "id": "philips-hue",
@@ -304,6 +304,31 @@
       "fichier": "utilitaires/medal/medal-1.0.1.zip",
       "taille_octets": 15898,
       "empreinte_sha256": "82909b91b62f33f4d0a8bba0cdd4f59808c3618ca633f24221c4b52e0f5ea7c8"
+    },
+    {
+      "id": "nvidia-app",
+      "nom": "NVIDIA App",
+      "api": 2,
+      "categorie": "utilitaires",
+      "resume": "Replay, enregistrement, capture et superposition NVIDIA, vidéo confirmée sur la touche.",
+      "description": "Envoie les raccourcis réglés dans NVIDIA App (lus sur ce PC) seulement quand tu appuies : enregistrer le replay, replay instantané, enregistrement, capture d'écran, superposition. La touche montre le raccourci, ✓ CLIP quand la vidéo arrive et FERMÉ quand NVIDIA App ne tourne pas. Ouvre aussi NVIDIA App et le dossier des vidéos.",
+      "tags": [
+        "nvidia",
+        "replay",
+        "capture",
+        "vidéo"
+      ],
+      "logo": "utilitaires/nvidia-app/logo.png",
+      "version": "2.0.0",
+      "stardeck_minimum": "1.23.1",
+      "permissions": [
+        "touches",
+        "processus",
+        "dossier"
+      ],
+      "fichier": "utilitaires/nvidia-app/nvidia-app-2.0.0.zip",
+      "taille_octets": 22925,
+      "empreinte_sha256": "cf65c458edecfc11e39784445af9f737e7b1e6ca276ab3128f68acf61fa47a0c"
     },
     {
       "id": "space-engineers-2",
