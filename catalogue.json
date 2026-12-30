@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 17,
+  "version_catalogue": 18,
   "modules": [
     {
       "id": "philips-hue",
@@ -243,15 +243,15 @@
         "vaisseau"
       ],
       "logo": "star-citizen/sc-telemetrie/logo.png",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "stardeck_minimum": "1.22.5",
       "permissions": [
         "jeu",
         "touches"
       ],
-      "fichier": "star-citizen/sc-telemetrie/sc-telemetrie-2.0.2.zip",
-      "taille_octets": 7220192,
-      "empreinte_sha256": "b7fce498468ab4fa290b9b37cdb92c103ee2d34eee8c5bedb9747363113f54ff"
+      "fichier": "star-citizen/sc-telemetrie/sc-telemetrie-2.0.3.zip",
+      "taille_octets": 7220287,
+      "empreinte_sha256": "93708b4195c75d66159588f6cb4c1c16347049f0392fe0c0473f405dbdd6f7b0"
     },
     {
       "id": "pack-sc",
