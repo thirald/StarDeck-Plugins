@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 13,
+  "version_catalogue": 14,
   "modules": [
     {
       "id": "philips-hue",
@@ -182,14 +182,14 @@
         "ia"
       ],
       "logo": "utilitaires/claude-code/logo.png",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "stardeck_minimum": "1.22.5",
       "permissions": [
         "fichiers:claude code"
       ],
-      "fichier": "utilitaires/claude-code/claude-code-2.0.0.zip",
-      "taille_octets": 27598,
-      "empreinte_sha256": "65e39dc34b88b8c78daaccce9b77b09d887ec92e3c540d025c9a15cfc3a2727f"
+      "fichier": "utilitaires/claude-code/claude-code-2.0.1.zip",
+      "taille_octets": 27784,
+      "empreinte_sha256": "72fb2c37c2015e0fd4ebfed69966b5c445dea131cf38db35f5bc0c62c8458cba"
     },
     {
       "id": "vscode",
