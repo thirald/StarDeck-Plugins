@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 16,
+  "version_catalogue": 17,
   "modules": [
     {
       "id": "philips-hue",
@@ -26,15 +26,15 @@
         "ambiance"
       ],
       "logo": "maison/hue-lumieres/logo.png",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "stardeck_minimum": "1.22.5",
       "permissions": [
         "reseau_local",
         "jeu"
       ],
-      "fichier": "maison/hue-lumieres/hue-lumieres-2.0.0.zip",
-      "taille_octets": 151480,
-      "empreinte_sha256": "f4426bc40bd5da989adcd9915df1f9a38fd3760e579ed09fe879aa6c56c39553"
+      "fichier": "maison/hue-lumieres/hue-lumieres-2.0.1.zip",
+      "taille_octets": 152061,
+      "empreinte_sha256": "fed2bcf8246e0585f8ef38ea0f2d05e600940b3203376cdea1f42982d16ecf89"
     },
     {
       "id": "spotify",
