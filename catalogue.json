@@ -1,5 +1,5 @@
 {
-  "version_catalogue": 14,
+  "version_catalogue": 15,
   "modules": [
     {
       "id": "philips-hue",
@@ -329,6 +329,30 @@
       "fichier": "utilitaires/nvidia-app/nvidia-app-2.0.0.zip",
       "taille_octets": 22925,
       "empreinte_sha256": "cf65c458edecfc11e39784445af9f737e7b1e6ca276ab3128f68acf61fa47a0c"
+    },
+    {
+      "id": "tobii",
+      "nom": "Tobii",
+      "api": 2,
+      "categorie": "utilitaires",
+      "resume": "Recentrer la vue et suivi de la tête ON/OFF de Tobii, d'un appui.",
+      "description": "Envoie, seulement quand tu appuies, les raccourcis réglés dans Tobii Game Hub (Ctrl+F9 et Ctrl+F10 par défaut, à changer dans la page de réglages ou bouton par bouton) : recentrer la vue, suivi de la tête ON/OFF. La touche montre le raccourci envoyé et FERMÉ quand le service Tobii ne tourne pas. Ouvre aussi Tobii Game Hub.",
+      "tags": [
+        "tobii",
+        "suivi de la tête",
+        "eye tracker",
+        "recentrer"
+      ],
+      "logo": "utilitaires/tobii/logo.png",
+      "version": "2.0.0",
+      "stardeck_minimum": "1.23.1",
+      "permissions": [
+        "touches",
+        "processus"
+      ],
+      "fichier": "utilitaires/tobii/tobii-2.0.0.zip",
+      "taille_octets": 19999,
+      "empreinte_sha256": "21b3af2b0067550bd48ecf8b95d89c2c2c17b2adf02e80b199ab4a264f9561aa"
     },
     {
       "id": "space-engineers-2",
